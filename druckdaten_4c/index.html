@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Mmaah Oldenburg Druckdaten</title>
+<style>
+:root { --bg:#120c10; --karte:#1d1519; --linie:#3a2a31; --text:#f4ece6; --leise:#b9a8a8; --orange:#FF4005;
+        --putz:#e9e4dc; --schild:#f6f3ee; --glas:#2b343c; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 -apple-system, "Helvetica Neue", Arial, sans-serif; }
+.wrap { max-width:1180px; margin:0 auto; padding:0 16px 80px; }
+header { padding:34px 0 8px; }
+h1 { margin:0; font-size:30px; letter-spacing:-.01em; } h1 span { color:var(--orange); }
+.unter { color:var(--leise); margin-top:4px; }
+.gross { display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 6px; }
+.knopf { display:inline-block; padding:10px 16px; border-radius:999px; border:1px solid var(--linie); background:var(--karte);
+          color:var(--text); text-decoration:none; font-weight:600; font-size:14px; }
+.knopf:hover { border-color:var(--orange); }
+.knopf.haupt { background:var(--orange); border-color:var(--orange); color:#fff; }
+.box { background:var(--karte); border:1px solid var(--linie); border-radius:14px; padding:18px 20px; margin:22px 0; }
+.box h3 { margin:0 0 8px; font-size:16px; }
+.box ul { margin:0; padding-left:18px; color:var(--leise); } .box li { margin:5px 0; } .box b { color:var(--text); }
+.box.warn { border-color:var(--orange); }
+.uebersicht { display:grid; grid-template-columns:1.25fr 1fr; gap:18px; align-items:start; }
+.uebersicht svg { width:100%; height:auto; background:#0c0809; border-radius:12px; border:1px solid var(--linie); }
+svg text { font-family:-apple-system, Arial, sans-serif; text-anchor:middle; }
+svg .nr { fill:#fff; font-size:150px; font-weight:800; } svg .wa { font-size:230px; font-weight:900; font-style:italic; }
+svg .vol { fill:#fff; font-size:110px; font-weight:800; } svg .klein { fill:#8c9aa5; font-size:90px; }
+svg .mass { fill:var(--leise); font-size:82px; }
+.liste { list-style:none; margin:0; padding:0; }
+.liste li { display:flex; gap:10px; padding:8px 0; border-bottom:1px solid var(--linie); }
+.liste a { color:var(--text); text-decoration:none; } .liste a:hover { color:var(--orange); }
+.liste .n { flex:0 0 26px; height:26px; border-radius:50%; background:var(--orange); color:#fff; font-weight:800; display:grid; place-items:center; font-size:13px; }
+.liste small { color:var(--leise); display:block; }
+.flaeche { border-top:1px solid var(--linie); padding:28px 0 6px; }
+.flaeche .kopf { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+.flaeche h2 { margin:0; font-size:21px; }
+.flaeche .nr { width:34px; height:34px; border-radius:50%; background:var(--orange); color:#fff; font-weight:800; display:grid; place-items:center; }
+.flaeche .mass { color:var(--orange); font-weight:700; margin-left:auto; }
+.inhalt { display:grid; grid-template-columns:300px 1fr; gap:22px; align-items:start; }
+.vorschau img { width:100%; border-radius:10px; border:1px solid var(--linie); display:block; background:#262e36; }
+table { border-collapse:collapse; width:100%; }
+th, td { text-align:left; vertical-align:top; padding:7px 0; border-bottom:1px solid var(--linie); }
+th { width:150px; color:var(--leise); font-weight:500; padding-right:14px; }
+.achtung { color:#ffb79c; margin:12px 0 0; }
+.knoepfe { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
+.ansichten { display:grid; grid-template-columns:repeat(auto-fill, minmax(180px, 1fr)); gap:8px; }
+.ansichten a { color:var(--leise); text-decoration:none; font-size:13px; }
+.ansichten img { width:100%; border-radius:8px; display:block; border:1px solid var(--linie); }
+footer { color:var(--leise); border-top:1px solid var(--linie); margin-top:30px; padding-top:18px; font-size:14px; }
+footer a { color:var(--text); }
+@media (max-width:820px) { .uebersicht, .inhalt { grid-template-columns:1fr; } .flaeche .mass { margin-left:0; width:100%; } h1 { font-size:24px; } }
+@media print { body { background:#fff; color:#000; } .knopf, .knoepfe, .gross { display:none; } .box, .flaeche { break-inside:avoid; } }
+</style></head><body><div class="wrap">
+<header>
+  <h1>mmaah! <span>Oldenburg</span> · Druckdaten</h1>
+  <div class="unter">Staustr. 11, Oldenburg · Ladenfront, Variante 4c · Stand 08.12.2026 · für den Werbetechniker</div>
+  <div class="gross">
+    <a class="knopf haupt" href="Mmaah_Oldenburg_Druckdaten_4c_2026-12-08.zip" download>Alle Druckdaten als ZIP laden</a>
+    <a class="knopf" href="https://github.com/nadercbz/mmaah-oldenburg-3d/tree/main/druckdaten_4c" target="_blank">Ordner auf GitHub</a>
+    <a class="knopf" href="../" target="_blank">3D Ansicht der Ladenfront</a>
+  </div>
+</header>
+
+<div class="box warn">
+  <h3>Vor der Produktion bitte vor Ort aufmessen</h3>
+  <ul>
+    <li>Alle Glasmaße stammen aus Fotos und dem 3D Modell (Türhöhe 2,12 m als Maßstab). <b>Bitte jede Scheibe aufmessen</b> und die Datei auf das echte Glasmaß anpassen: Motiv mittig halten, Größe proportional, Höhen über Gehweg wie angegeben.</li>
+    <li>Vor dem Druck einen Korrekturabzug an Mmaah zur Freigabe schicken.</li>
+  </ul>
+</div>
+
+<div class="box">
+  <h3>So sind die Dateien angelegt</h3>
+  <ul>
+    <li><b>Maßstab 1:1</b>, Einheit Millimeter, Seitengröße = Fläche. Alle Motive <b>seitenrichtig von außen</b> gesehen, außer 2b: die Innenseite ist so angelegt, wie man sie von innen sieht.</li>
+    <li><b>PDF</b>: Vektor, Schriften eingebettet. <b>SVG</b>: Schrift in Pfade umgewandelt, für Plotter, Fräse und Laser (Illustrator, Corel, Flexi).</li>
+    <li>Weiße Motive liegen als <b>Weiß auf transparentem Grund</b>. Im Programm den Hintergrund dunkel stellen oder die Vorschau JPG ansehen.</li>
+    <li>Kein Beschnitt nötig bei Plott. Für Digitaldruck bitte selbst 3 bis 5 mm Beschnitt anlegen.</li>
+    <li>Oberlichter über Fenstern und Tür sowie das schmale Seitenfenster bleiben <b>ohne Beklebung</b>. Die Markise ist nicht Teil dieser Druckdaten.</li>
+  </ul>
+</div>
+
+<div class="uebersicht">
+  <svg viewBox='-200 0 4420 4760' role='img' aria-label='Fassade Staustr. 11 mit nummerierten Flächen'><rect x='0' y='130' width='4020' height='4370' fill='var(--putz)'/><rect x='0' y='250' width='4020' height='950' fill='var(--schild)' stroke='var(--linie)' stroke-width='8'/><line x1='-200' y1='4500' x2='4220' y2='4500' stroke='var(--leise)' stroke-width='10'/><rect x='460' y='2380' width='880' height='1520' fill='var(--glas)' stroke='#111' stroke-width='22'/><rect x='1530' y='2450' width='960' height='1900' fill='var(--glas)' stroke='#111' stroke-width='22'/><rect x='2680' y='2380' width='880' height='1520' fill='var(--glas)' stroke='#111' stroke-width='22'/><rect x='460' y='1710' width='880' height='540' fill='var(--glas)' stroke='#111' stroke-width='22'/><rect x='1460' y='1710' width='1100' height='540' fill='var(--glas)' stroke='#111' stroke-width='22'/><rect x='2680' y='1710' width='880' height='540' fill='var(--glas)' stroke='#111' stroke-width='22'/><text x='900.0' y='2010.0' class='klein'>frei</text><text x='2010.0' y='2010.0' class='klein'>frei</text><text x='3120.0' y='2010.0' class='klein'>frei</text><rect x='570' y='2560' width='660' height='1150' fill='none' stroke='#fff' stroke-width='14' stroke-dasharray='40 26'/><rect x='2752' y='2870' width='736' height='1030' fill='none' stroke='#fff' stroke-width='14' stroke-dasharray='40 26'/><rect x='1677' y='2559' width='666' height='1149' fill='none' stroke='#fff' stroke-width='14' stroke-dasharray='40 26'/><rect x='1060' y='499' width='1900' height='451' fill='none' stroke='#9a9a9a' stroke-width='10' stroke-dasharray='40 26'/><text x='2010' y='765' class='wa' fill='none' stroke='#000' stroke-width='12'>mmaah!</text><circle cx='900' cy='3000' r='120' fill='var(--orange)'/><text x='900' y='3052' class='nr'>1</text><circle cx='3120' cy='3000' r='120' fill='var(--orange)'/><text x='3120' y='3052' class='nr'>2</text><circle cx='2010' cy='3350' r='120' fill='var(--orange)'/><text x='2010' y='3402' class='nr'>3</text><circle cx='3300' cy='725' r='120' fill='var(--orange)'/><text x='3300' y='777' class='nr'>5</text><text x='2010' y='4700' class='mass'>Front 4.020 mm zwischen den Pfeilern · 4 Seitenfenster im Durchgang · 6 innen hinter dem Tresen</text></svg>
+  <div class="box" style="margin:0">
+    <h3>Die sieben Dateien</h3>
+    <ul class="liste">
+      <li><span class="n">1</span><a href="#f1">Fenster links, beide Schriftblöcke<small>Plott weiß · 880 x 1520 mm</small></a></li>
+      <li><span class="n">2a</span><a href="#f2a">Fenster rechts außen, Frau<small>Digitaldruck mit Konturschnitt · 880 x 1520 mm</small></a></li>
+      <li><span class="n">2b</span><a href="#f2b">Fenster rechts innen, Frau gespiegelt<small>Digitaldruck, deckungsgleich · 880 x 1520 mm</small></a></li>
+      <li><span class="n">3</span><a href="#f3">Tür, Wappen und Logo hoch<small>Plott weiß und Logo Druck · 960 x 1900 mm</small></a></li>
+      <li><span class="n">4</span><a href="#f4">Seitenfenster Durchgang, Neon 잇코리안<small>LED Neon auf 4 Acrylplatten · 500 x 2.015 mm</small></a></li>
+      <li><span class="n">5</span><a href="#f5">Schildfeld, Outline Sticker mmaah!<small>Plott schwarz · 1900 x 451 mm</small></a></li>
+      <li><span class="n">6</span><a href="#f6">Rückwand innen, EAT KOREAN mit Mund<small>10 mm Teile · 560 x 1168 mm</small></a></li>
+    </ul>
+  </div>
+</div>
+
+<section class='flaeche' id='f1'>
+  <div class='kopf'><span class='nr'>1</span><h2>Fenster links · KOREAN BBQ ON RICE und KOREAN FRIED CHICKEN</h2><span class='mass'>880 x 1520 mm</span></div>
+  <div class='inhalt'>
+    <a class='vorschau' href='vorschau/01_Fenster_links_KOREAN-BBQ-ON-RICE_und_FRIED-CHICKEN.jpg' target='_blank'><img src='vorschau/01_Fenster_links_KOREAN-BBQ-ON-RICE_und_FRIED-CHICKEN.jpg' alt='Vorschau Fenster links · KOREAN BBQ ON RICE und KOREAN FRIED CHICKEN'></a>
+    <div>
+      <table><tr><th>Glas (Entwurf)</th><td>880 x 1.520 mm, Unterkante ca. 600 mm über Gehweg</td></tr><tr><th>Motiv</th><td>beide Schriftblöcke übereinander als weiße Outline, je 660 mm breit, mittig. Oberkante 1,94 m, Unterkante 0,79 m über Gehweg. Unterzeile KOREAN STREET FOOD · SINCE 2012 nur einmal, unter FRIED CHICKEN</td></tr><tr><th>Verfahren</th><td>Plott aus weißer Hochleistungsfolie, gegossen, matt (z. B. Oracal 751C weiß oder gleichwertig), entgittern, übertragen</td></tr><tr><th>Montage</th><td>außen, seitenrichtig wie die Datei</td></tr><tr><th>Farbe</th><td>Weiß</td></tr></table>
+      <div class='knoepfe'>
+        <a class='knopf haupt' href='01_Fenster_links_KOREAN-BBQ-ON-RICE_und_FRIED-CHICKEN.pdf' download>PDF 1:1</a>
+        <a class='knopf' href='01_Fenster_links_KOREAN-BBQ-ON-RICE_und_FRIED-CHICKEN.svg' download>SVG (Schrift in Pfaden)</a>
+        <a class='knopf' href='vorschau/01_Fenster_links_KOREAN-BBQ-ON-RICE_und_FRIED-CHICKEN.jpg' download>Vorschau JPG</a>
+        
+      </div>
+      <div class='ansichten'><a href='../img/v4c_01_Front.jpg' target='_blank'><img src='../img/v4c_01_Front_m.jpg' alt='Front' loading='lazy'><span>Front</span></a><a href='../img/v4c_03_Schraeg_links.jpg' target='_blank'><img src='../img/v4c_03_Schraeg_links_m.jpg' alt='Schräg links' loading='lazy'><span>Schräg links</span></a></div>
+    </div>
+  </div>
+</section>
+<section class='flaeche' id='f2a'>
+  <div class='kopf'><span class='nr' style='font-size:13px'>2a</span><h2>Fenster rechts außen · Frau mit Chicken Bite</h2><span class='mass'>880 x 1520 mm</span></div>
+  <div class='inhalt'>
+    <a class='vorschau' href='vorschau/02a_Fenster_rechts_Frau_aussen.jpg' target='_blank'><img src='vorschau/02a_Fenster_rechts_Frau_aussen.jpg' alt='Vorschau Fenster rechts außen · Frau mit Chicken Bite'></a>
+    <div>
+      <table><tr><th>Glas (Entwurf)</th><td>880 x 1.520 mm, Unterkante ca. 600 mm über Gehweg</td></tr><tr><th>Motiv</th><td>zwinkernde Frau mit Chicken Bite, Freisteller 1.030 mm hoch und ca. 736 mm breit, waagerecht mittig, unten bündig an der Glaskante</td></tr><tr><th>Verfahren</th><td>Digitaldruck 4c auf weißer, blickdichter Folie (z. B. Oracal 3551 oder gleichwertig), UV Laminat matt, Konturschnitt nach der Magenta Kontur (eigene Datei, 1,5 mm um das Motiv)</td></tr><tr><th>Montage</th><td>außen, seitenrichtig wie die Datei</td></tr><tr><th>Auflösung</th><td>Foto ca. 4,4 Pixel pro mm (110 dpi bei 1:1), für die Betrachtung auf Abstand ausreichend</td></tr></table><p class='achtung'>Grundlage ist der freigestellte Mmaah Freisteller (Caddy Beklebung). Die PDF enthält das Foto in voller Auflösung.</p>
+      <div class='knoepfe'>
+        <a class='knopf haupt' href='02a_Fenster_rechts_Frau_aussen.pdf' download>PDF 1:1</a>
+        <a class='knopf' href='02a_Fenster_rechts_Frau_aussen.svg' download>Schneidkontur SVG</a>
+        <a class='knopf' href='vorschau/02a_Fenster_rechts_Frau_aussen.jpg' download>Vorschau JPG</a>
+        <a class='knopf' href='02a_Fenster_rechts_Frau_aussen_Schneidkontur.pdf' download>Schneidkontur PDF</a>
+      </div>
+      <div class='ansichten'><a href='../img/v4c_05_Tuer_nah.jpg' target='_blank'><img src='../img/v4c_05_Tuer_nah_m.jpg' alt='Tür nah' loading='lazy'><span>Tür nah</span></a><a href='../img/v4c_02_Schraeg_rechts.jpg' target='_blank'><img src='../img/v4c_02_Schraeg_rechts_m.jpg' alt='Schräg rechts' loading='lazy'><span>Schräg rechts</span></a></div>
+    </div>
+  </div>
+</section>
+<section class='flaeche' id='f2b'>
+  <div class='kopf'><span class='nr' style='font-size:13px'>2b</span><h2>Fenster rechts innen · Frau gespiegelt, deckungsgleich</h2><span class='mass'>880 x 1520 mm</span></div>
+  <div class='inhalt'>
+    <a class='vorschau' href='vorschau/02b_Fenster_rechts_Frau_innen_gespiegelt.jpg' target='_blank'><img src='vorschau/02b_Fenster_rechts_Frau_innen_gespiegelt.jpg' alt='Vorschau Fenster rechts innen · Frau gespiegelt, deckungsgleich'></a>
+    <div>
+      <table><tr><th>Glas (Entwurf)</th><td>880 x 1.520 mm, Unterkante ca. 600 mm über Gehweg</td></tr><tr><th>Motiv</th><td>zwinkernde Frau mit Chicken Bite, Freisteller 1.030 mm hoch und ca. 736 mm breit, waagerecht mittig, unten bündig an der Glaskante</td></tr><tr><th>Verfahren</th><td>wie 2a: Digitaldruck auf weißer, blickdichter Folie, Laminat matt, Konturschnitt nach eigener Magenta Kontur</td></tr><tr><th>Montage</th><td>innen auf dieselbe Scheibe, genau deckungsgleich hinter 2a. Die Datei ist so angelegt, wie man sie von innen sieht: von innen gesehen mittig und unten bündig</td></tr><tr><th>Logos</th><td>Das Motiv ist gespiegelt, damit es von innen genau den Außenaufkleber abdeckt. Die Logos mmaah! auf Cap und Shirt sind zurückgedreht und von innen richtig lesbar</td></tr></table><p class='achtung'>Erst 2a außen kleben, dann 2b innen passgenau dahinter. Am besten die Außenkontur innen mit Kreppband nachziehen und daran ausrichten.</p>
+      <div class='knoepfe'>
+        <a class='knopf haupt' href='02b_Fenster_rechts_Frau_innen_gespiegelt.pdf' download>PDF 1:1</a>
+        <a class='knopf' href='02b_Fenster_rechts_Frau_innen_gespiegelt.svg' download>Schneidkontur SVG</a>
+        <a class='knopf' href='vorschau/02b_Fenster_rechts_Frau_innen_gespiegelt.jpg' download>Vorschau JPG</a>
+        <a class='knopf' href='02b_Fenster_rechts_Frau_innen_gespiegelt_Schneidkontur.pdf' download>Schneidkontur PDF</a>
+      </div>
+      <div class='ansichten'><a href='../img/v4c_08_Innen_Fenster.jpg' target='_blank'><img src='../img/v4c_08_Innen_Fenster_m.jpg' alt='Innen, Blick aufs Fenster' loading='lazy'><span>Innen, Blick aufs Fenster</span></a></div>
+    </div>
+  </div>
+</section>
+<section class='flaeche' id='f3'>
+  <div class='kopf'><span class='nr'>3</span><h2>Tür · Wappen EAT KOREAN SINCE 2012 먹자 und Logo (hoch)</h2><span class='mass'>960 x 1900 mm</span></div>
+  <div class='inhalt'>
+    <a class='vorschau' href='vorschau/03_Tuer_Wappen_und_Logo_hoch.jpg' target='_blank'><img src='vorschau/03_Tuer_Wappen_und_Logo_hoch.jpg' alt='Vorschau Tür · Wappen EAT KOREAN SINCE 2012 먹자 und Logo (hoch)'></a>
+    <div>
+      <table><tr><th>Glas (Entwurf)</th><td>960 x 1.900 mm, Unterkante ca. 150 mm über Gehweg</td></tr><tr><th>Motiv</th><td>Wappen weiß 666 mm breit, Oberkante 1,94 m über Gehweg wie die Fensterschrift, darunter Logo mmaah! KOREAN STREET FOOD 440 mm breit, Abstand 70 mm, Logo Unterkante ca. 0,79 m</td></tr><tr><th>Verfahren</th><td>Wappen als Plott weiß. Logo als Digitaldruck auf weißer Folie mit Konturschnitt oder zweifarbig geplottet (Orange und Weiß)</td></tr><tr><th>Montage</th><td>außen, seitenrichtig</td></tr><tr><th>Farben</th><td>Weiß, Mmaah Orange #FF4005 (nach Farbmuster Mmaah abstimmen)</td></tr></table><p class='achtung'>Griff und Schloss vor Ort prüfen: im Entwurf ist der diagonale Stangengriff entfernt, damit er das Wappen nicht verdeckt.</p>
+      <div class='knoepfe'>
+        <a class='knopf haupt' href='03_Tuer_Wappen_und_Logo_hoch.pdf' download>PDF 1:1</a>
+        <a class='knopf' href='03_Tuer_Wappen_und_Logo_hoch.svg' download>SVG (Schrift in Pfaden)</a>
+        <a class='knopf' href='vorschau/03_Tuer_Wappen_und_Logo_hoch.jpg' download>Vorschau JPG</a>
+        
+      </div>
+      <div class='ansichten'><a href='../img/v4c_05_Tuer_nah.jpg' target='_blank'><img src='../img/v4c_05_Tuer_nah_m.jpg' alt='Tür nah' loading='lazy'><span>Tür nah</span></a><a href='../img/v4c_01_Front.jpg' target='_blank'><img src='../img/v4c_01_Front_m.jpg' alt='Front' loading='lazy'><span>Front</span></a></div>
+    </div>
+  </div>
+</section>
+<section class='flaeche' id='f4'>
+  <div class='kopf'><span class='nr'>4</span><h2>Seitenfenster · Neon 잇코리안 auf Acryl</h2><span class='mass'>4 Platten je 500 x 500 mm, gesamt 500 x 2.015 mm</span></div>
+  <div class='inhalt'>
+    <a class='vorschau' href='vorschau/04_Seitenfenster_Neon_Ikorian.jpg' target='_blank'><img src='vorschau/04_Seitenfenster_Neon_Ikorian.jpg' alt='Vorschau Seitenfenster · Neon 잇코리안 auf Acryl'></a>
+    <div>
+      <table><tr><th>Lage</th><td>großes Seitenfenster im Durchgang, innen hinter dem Glas, Mitte des Stapels 1,55 m über Boden</td></tr><tr><th>Aufbau</th><td>4 Acrylplatten klar 8 mm, je 500 x 500 mm, 5 mm Fuge, Zeichen von oben 잇 코 리 안</td></tr><tr><th>Neon</th><td>LED Neon Flex frontleuchtend ca. 12 mm, orange Linie = Röhrenmitte, Leuchtfarbe orange-rot sehr warm (#FF4A14 als Richtwert, Farbprobe)</td></tr><tr><th>Befestigung</th><td>je Platte 4 Bohrungen Ø 8 mm, 40 mm vom Rand, Alu Abstandshalter, 2 Stahlseile vom Sturz</td></tr></table><p class='achtung'>Unverändert gegenüber Variante 4.</p>
+      <div class='knoepfe'>
+        <a class='knopf haupt' href='04_Seitenfenster_Neon_Ikorian.pdf' download>PDF 1:1</a>
+        <a class='knopf' href='04_Seitenfenster_Neon_Ikorian.svg' download>SVG (Schrift in Pfaden)</a>
+        <a class='knopf' href='vorschau/04_Seitenfenster_Neon_Ikorian.jpg' download>Vorschau JPG</a>
+        
+      </div>
+      <div class='ansichten'><a href='../img/v4c_04_Durchgang_Seitenfenster.jpg' target='_blank'><img src='../img/v4c_04_Durchgang_Seitenfenster_m.jpg' alt='Durchgang' loading='lazy'><span>Durchgang</span></a></div>
+    </div>
+  </div>
+</section>
+<section class='flaeche' id='f5'>
+  <div class='kopf'><span class='nr'>5</span><h2>Schildfeld · Outline Sticker mmaah!</h2><span class='mass'>1900 x 451 mm</span></div>
+  <div class='inhalt'>
+    <a class='vorschau' href='vorschau/05_Schildfeld_Outline_Sticker_mmaah.jpg' target='_blank'><img src='vorschau/05_Schildfeld_Outline_Sticker_mmaah.jpg' alt='Vorschau Schildfeld · Outline Sticker mmaah!'></a>
+    <div>
+      <table><tr><th>Maß</th><td>1.900 x 451 mm</td></tr><tr><th>Motiv</th><td>Logo mmaah! als schwarze Outline, Strich 18 mm von der Buchstabenkante nach innen</td></tr><tr><th>Verfahren</th><td>Plott schwarz, gegossen, matt, direkt auf das weiße Schildfeld</td></tr><tr><th>Farbe</th><td>Schwarz</td></tr></table><p class='achtung'>Keine gebaute Werbeanlage, nur flacher Sticker. Unverändert gegenüber Variante 4.</p>
+      <div class='knoepfe'>
+        <a class='knopf haupt' href='05_Schildfeld_Outline_Sticker_mmaah.pdf' download>PDF 1:1</a>
+        <a class='knopf' href='05_Schildfeld_Outline_Sticker_mmaah.svg' download>SVG (Schrift in Pfaden)</a>
+        <a class='knopf' href='vorschau/05_Schildfeld_Outline_Sticker_mmaah.jpg' download>Vorschau JPG</a>
+        
+      </div>
+      <div class='ansichten'><a href='../img/v4c_01_Front.jpg' target='_blank'><img src='../img/v4c_01_Front_m.jpg' alt='Front' loading='lazy'><span>Front</span></a><a href='../img/v4c_06_Totale_Strasse.jpg' target='_blank'><img src='../img/v4c_06_Totale_Strasse_m.jpg' alt='Totale' loading='lazy'><span>Totale</span></a></div>
+    </div>
+  </div>
+</section>
+<section class='flaeche' id='f6'>
+  <div class='kopf'><span class='nr'>6</span><h2>Rückwand · EAT KOREAN SINCE 2012 먹자 mit Mund</h2><span class='mass'>560 x 1168 mm</span></div>
+  <div class='inhalt'>
+    <a class='vorschau' href='vorschau/06_Rueckwand_EAT_KOREAN_mit_Mund.jpg' target='_blank'><img src='vorschau/06_Rueckwand_EAT_KOREAN_mit_Mund.jpg' alt='Vorschau Rückwand · EAT KOREAN SINCE 2012 먹자 mit Mund'></a>
+    <div>
+      <table><tr><th>Maß</th><td>gesamt 560 x 1.168 mm, Lettern 559 x 920 mm, Mund 560 x 318 mm</td></tr><tr><th>Lage</th><td>innen hinter dem Tresen auf schwarzer Wandfläche, Unterkante Mund 1,27 m, Oberkante Lettern 2,44 m</td></tr><tr><th>Teile</th><td>Lettern Creme, Mund Orange, Zungenrand Schwarz (Plotterfolie), Zunge Blau, je 10 mm</td></tr><tr><th>Montage</th><td>geklebt, PDF 1:1 als Schablone</td></tr></table><p class='achtung'>Unverändert gegenüber Variante 4.</p>
+      <div class='knoepfe'>
+        <a class='knopf haupt' href='06_Rueckwand_EAT_KOREAN_mit_Mund.pdf' download>PDF 1:1</a>
+        <a class='knopf' href='06_Rueckwand_EAT_KOREAN_mit_Mund.svg' download>SVG (Schrift in Pfaden)</a>
+        <a class='knopf' href='vorschau/06_Rueckwand_EAT_KOREAN_mit_Mund.jpg' download>Vorschau JPG</a>
+        <a class='knopf' href='06_Rueckwand_Teil1_Lettern_EAT_KOREAN_SINCE_2012_Creme_Kontur_1zu1.pdf' download>Teil 1 Lettern Creme</a><a class='knopf' href='06_Rueckwand_Teil2_Mund_Orange_Kontur_1zu1.pdf' download>Teil 2 Mund Orange</a><a class='knopf' href='06_Rueckwand_Teil3_Zungenrand_Schwarz_Plotterfolie_Kontur_1zu1.pdf' download>Teil 3 Zungenrand Schwarz</a><a class='knopf' href='06_Rueckwand_Teil4_Zunge_Blau_Kontur_1zu1.pdf' download>Teil 4 Zunge Blau</a>
+      </div>
+      <div class='ansichten'><a href='../img/v4c_07_Innen.jpg' target='_blank'><img src='../img/v4c_07_Innen_m.jpg' alt='Innen' loading='lazy'><span>Innen</span></a></div>
+    </div>
+  </div>
+</section>
+<footer>
+  Rückfragen zu den Daten an Nader. Alle Dateien liegen auch im GitHub Ordner
+  <a href="https://github.com/nadercbz/mmaah-oldenburg-3d/tree/main/druckdaten_4c" target="_blank">https://github.com/nadercbz/mmaah-oldenburg-3d/tree/main/druckdaten_4c</a>.
+  Diese Seite: <a href="https://nadercbz.github.io/mmaah-oldenburg-3d/druckdaten_4c/">https://nadercbz.github.io/mmaah-oldenburg-3d/druckdaten_4c/</a>
+</footer>
+</div></body></html>
