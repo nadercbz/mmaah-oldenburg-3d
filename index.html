@@ -98,7 +98,7 @@ const VARS = [
   ["v10", "10 · Hier endet dein Hunger", "<b>Nach Day Et.</b> Ein Satz riesig in Mmaah Orange über beide Fenster: HIER ENDET DEIN HUN-GER. Auf der Tür klein Logo und Programm wie die Öffnungszeiten im Vorbild."],
   ["v11", "11 · Wandelhalle", "<b>Nach der Hamburg Folie V59.</b> Seoul Wallpaper als satiniertes Glasdekor, links HIER BESTELLEN / ÜBERALL GENIESSEN in Aubergine mit App Karte und echtem QR Code, rechts KOREANISCH? ABER SCHNELL! und Hol dir jetzt: KOREAN FRIED CHICKEN. Tür mit freiem Sichtfeld, Logo im Oberlicht."],
 ];
-const ANS = [["01_Front","Front"],["02_Schraeg_rechts","Schräg rechts"],["03_Schraeg_links","Schräg links"],["04_Durchgang_Seitenfenster","Durchgang, Seitenfenster"],["05_Tuer_nah","Tür nah"],["06_Totale_Strasse","Totale"],["07_Innen","Innen"]];
+const ANS = [["01_Front","Front"],["02_Schraeg_rechts","Schräg rechts"],["03_Schraeg_links","Schräg links"],["04_Durchgang_Seitenfenster","Durchgang, Seitenfenster"],["05_Tuer_nah","Tür nah"],["06_Totale_Strasse","Totale"],["07_Innen","Innen"],["08_Innen_Fenster","Innen, Fenster"]];
 let v = "v4", a = "01_Front", mk = false;
 try { v = localStorage.getItem("ol_v") || v; } catch (e) {}
 const vars = document.getElementById("vars"), reihe = document.getElementById("ansichten");
@@ -106,8 +106,8 @@ function zeichnen() {
   vars.innerHTML = ""; reihe.innerHTML = "";
   VARS.forEach(([k, n]) => { const b = document.createElement("button"); b.textContent = n; b.className = k === v ? "an" : ""; b.onclick = () => { v = k; try { localStorage.setItem("ol_v", v); } catch (e) {} zeichnen(); }; vars.appendChild(b); });
   ANS.forEach(([k, n]) => { const f = document.createElement("figure"); f.className = k === a ? "an" : "";
-    f.innerHTML = `<img loading="lazy" src="img/${v}_${k}${mk ? "_markise" : ""}_m.jpg?a08e" alt="${n}"><figcaption>${n}</figcaption>`; f.onclick = () => { a = k; zeichnen(); }; reihe.appendChild(f); });
-  document.getElementById("bild").src = `img/${v}_${a}${mk ? "_markise" : ""}.jpg?a08e`;
+    f.innerHTML = `<img loading="lazy" src="img/${v}_${k}${mk ? "_markise" : ""}_m.jpg?a08f" alt="${n}"><figcaption>${n}</figcaption>`; f.onclick = () => { a = k; zeichnen(); }; reihe.appendChild(f); });
+  document.getElementById("bild").src = `img/${v}_${a}${mk ? "_markise" : ""}.jpg?a08f`;
   const mb = document.getElementById("markise"); mb.textContent = "Markise: " + (mk ? "an" : "aus"); mb.className = mk ? "an" : "";
   document.getElementById("text").innerHTML = VARS.find(x => x[0] === v)[2];
   const fv = v === "v0" ? "v1" : v;
@@ -121,11 +121,11 @@ VARS.forEach(([vk, vn]) => [false, true].forEach(m => ANS.forEach(([ak, an]) =>
   BILDER.push({ s: `img/${vk}_${ak}${m ? "_markise" : ""}`, t: `${vn} · ${an}${m ? " · mit Markise" : ""}` }))));
 let gi = 0;
 const gal = document.getElementById("gal"), gg = document.getElementById("grossGal");
-function grossZeigen() { document.getElementById("grossBild").src = BILDER[gi].s + ".jpg?a08e"; document.getElementById("grossText").textContent = `${gi + 1} / ${BILDER.length} · ${BILDER[gi].t}`; }
+function grossZeigen() { document.getElementById("grossBild").src = BILDER[gi].s + ".jpg?a08f"; document.getElementById("grossText").textContent = `${gi + 1} / ${BILDER.length} · ${BILDER[gi].t}`; }
 document.getElementById("galerieKnopf").onclick = () => {
   const r = document.getElementById("galRaster");
   if (!r.childElementCount) BILDER.forEach((b, i) => { const f = document.createElement("figure");
-    f.innerHTML = `<img loading="lazy" src="${b.s}_m.jpg?a08e" alt="${b.t}"><figcaption>${b.t}</figcaption>`;
+    f.innerHTML = `<img loading="lazy" src="${b.s}_m.jpg?a08f" alt="${b.t}"><figcaption>${b.t}</figcaption>`;
     f.onclick = () => { gi = i; grossZeigen(); gg.classList.add("offen"); }; r.appendChild(f); });
   gal.classList.add("offen");
 };
